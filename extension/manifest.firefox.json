@@ -1,0 +1,38 @@
+{
+  "manifest_version": 2,
+  "name": "Export Tab URLs",
+  "version": "1.0.0",
+  "description": "Export all browser tabs with rich metadata — URLs, titles, groups, and patterns.",
+  "permissions": [
+    "tabs",
+    "nativeMessaging",
+    "activeTab",
+    "contextMenus"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "export-tab-urls@s3nik",
+      "strict_min_version": "91.0"
+    }
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "commands": {
+    "export-tabs": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+E",
+        "mac": "Command+Shift+E"
+      },
+      "description": "Export all tabs to clipboard"
+    }
+  }
+}
